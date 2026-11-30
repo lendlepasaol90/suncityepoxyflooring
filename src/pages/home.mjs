@@ -337,6 +337,6 @@ export function renderHome() {
     title: 'Sun City Epoxy Flooring | Garage & Patio Coatings, Sun City AZ',
     description: 'Garage floor coatings, golf cart bays, patios and interior epoxy floors in Sun City, AZ. Careful prep, low-odor options and slip-resistant finishes. Free estimates.',
     path: '/',
-    schema: [businessSchema(), faqSchema(faqs), { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: `${site.domain}/` }],
+    schema: [businessSchema(), faqSchema(faqs), { '@context': 'https://schema.org', '@type': 'WebSite', '@id': `${site.domain}/#website`, url: `${site.domain}/`, name: site.name, alternateName: 'Epoxy Flooring Sun City AZ' }],
   }) + header('home') + body + footer();
 }
